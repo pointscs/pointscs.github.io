@@ -1,152 +1,607 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <title>POINTS</title>
     <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>POINTS — The rhythmic table juggling system, made simple.</title>
+    <meta name="description" content="POINTS is a project to teach and learn about coordination and music through table juggling and a structured system, in a fun, affordable, and effective way.">
+    <meta name="theme-color" content="#90d0d5">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet"
-          href="https://fonts.googleapis.com/css?family=Montserrat">
-    <meta name="viewport" 
-    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,400,0,0" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,400,0,0" />
+    <script>document.documentElement.classList.add('js');</script>
+    <noscript><style>.tab_panel{display:block!important;margin-bottom:1rem}.tab_list{display:none}</style></noscript>
   </head>
-  <body>
-    <div class="menu_container">
-        <div class="menu">
-            <div class="menu_item home_menu_item">
-                <a href="#home_screen"><img class="points_home" src="./src/points_home.png" alt="Points light logo">
-                </a>
-            </div>  
-            <div class="menu_item"><a href="#system_screen">The System</a></div>
-            <div class="menu_item"><a href="#about_us">About Us</a></div>
-            <div class="menu_item"><a href="#learn">Learn</a></div>
-            <!--<div class="menu_item"><a href="#donate">Donate</a></div> -->
-          
-            <div class="menu_item"><a href="#display" class="menu_hamburger"><img class="hamburger_icon" src="https://raw.githubusercontent.com/shawnpinciara/PointsWebsite/faf0363e4dcf59edb9915226695600d2724e5d31/menu.svg" alt="Points light logo"></a></div>
+  <body id="top">
+    <div class="scroll_progress" aria-hidden="true"><span id="scroll_bar"></span></div>
+
+    <header class="site_header">
+      <div class="site_header_inner">
+        <a class="brand" href="#top" aria-label="POINTS — back to top">
+          <img src="./src/points_home.png" alt="POINTS">
+        </a>
+        <nav class="site_nav" id="site_nav" aria-label="Sections">
+          <a href="#system">The system</a>
+          <a href="#about">About us</a>
+          <a href="#learn">Learn</a>
+          <a href="./tutorial/">Workshop</a>
+          <a href="#starter-deck">Starter deck</a>
+        </nav>
+        <button class="nav_toggle" id="nav_toggle" type="button" aria-expanded="false" aria-controls="site_nav">
+          <img src="./src/menu.svg" alt="">
+          <span class="sr_only">Menu</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home_screen">
+        <div class="hero_art" aria-hidden="true">
+          <img class="notation_card card_a" src="./src/cards_svg/POINTS_cards_FOGRA39-copy_p107.svg" alt="">
+          <img class="notation_card card_b" src="./src/cards_svg/POINTS_cards_FOGRA39-copy_p27.svg" alt="">
+          <img class="notation_card card_c" src="./src/cards_svg/POINTS_cards_FOGRA39-copy_p35.svg" alt="">
         </div>
-    </div>
-    <a href="#home_screen"><img class="go_to_top" src="./src/go_to_top.svg" alt="Points light logo">
-    </a>
-    
-    <div class="home_screen" id="home_screen">
-            <div class="splashscreen_container">
-                <div class="logo_container">
-                        <img class="logo_home" src="./src/logo_chiaro.svg" alt="Points light logo">
+
+        <div class="hero_inner" id="hero_inner">
+          <img class="hero_logo" src="./src/logo_chiaro.svg" alt="Points logo">
+          <p class="eyebrow reveal">The rhythmic table juggling system, made simple.</p>
+          <h1 class="reveal" style="--d:.06s">A fun, affordable and effective way to <em>teach and learn coordination</em>.</h1>
+          <p class="hero_text reveal" style="--d:.12s">
+            POINTS is a project to teach and learn about coordination and music through
+            table juggling and a structured system, in a fun, affordable, and effective
+            way.
+          </p>
+          <div class="hero_actions reveal" style="--d:.18s">
+            <a class="btn btn_primary" href="#system">Explore the system</a>
+            <a class="btn btn_ghost" href="#starter-deck">The Starter Deck</a>
+          </div>
+        </div>
+
+        <a class="scroll_cue" href="#system">
+          <span>Scroll</span>
+          <span class="scroll_line" aria-hidden="true"></span>
+        </a>
+      </section>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee_track">
+          <span>The rhythmic table juggling system, made simple.</span><span class="sep">•</span>
+          <span>Points Notation</span><span class="sep">•</span>
+          <span>Rhythmic table juggling</span><span class="sep">•</span>
+          <span>Coordination training</span><span class="sep">•</span>
+          <span>@points_notation</span><span class="sep">•</span>
+          <span>The rhythmic table juggling system, made simple.</span><span class="sep">•</span>
+          <span>Points Notation</span><span class="sep">•</span>
+          <span>Rhythmic table juggling</span><span class="sep">•</span>
+          <span>Coordination training</span><span class="sep">•</span>
+          <span>@points_notation</span><span class="sep">•</span>
+        </div>
+      </div>
+
+      <section class="section" id="system">
+        <div class="section_inner">
+          <div class="section_head">
+            <span class="section_num">01</span>
+            <span class="section_kicker">The system</span>
+          </div>
+          <div class="section_body">
+            <h2 class="reveal">What is POINTS?</h2>
+            <div class="prose reveal" style="--d:.06s">
+              <p>
+                POINTS is a project to teach and learn about coordination and music
+                through table juggling and a structured system, in a fun, affordable, and
+                effective way.
+              </p>
+              <p>
+                The project is based on Points Notation, a way of writing movement
+                invented by us. Using this easily learnable notation you'll have both
+                access to an infinite variety of moves and to a clear idea of how to
+                organize them depending on your patient's needs and wants.
+              </p>
+              <p>
+                Because we want Points to arrive to as many people as possible, we've made
+                it highly adaptable. There's no need for special objects, screens, or
+                spaces: all you need is a couple of lessons (which can be taken online)
+                and our cards (which you can even download and print by yourself if the
+                expedition of the material is a problem).
+              </p>
+              <p>
+                We want to help you help.<br>
+                Let's do it.<br>
+                Point!
+              </p>
+            </div>
+
+            <div class="steps">
+              <div class="step reveal">
+                <b>The notation</b>
+                <span>An easily learnable way of writing movement, invented by us.</span>
+              </div>
+              <div class="step reveal" style="--d:.07s">
+                <b>The moves</b>
+                <span>Access to an infinite variety of moves, and a clear idea of how to organize them.</span>
+              </div>
+              <div class="step reveal" style="--d:.14s">
+                <b>Anywhere</b>
+                <span>No special objects, screens or spaces: lessons online and our cards are enough.</span>
+              </div>
+              <div class="step reveal" style="--d:.21s">
+                <b>Adaptable</b>
+                <span>Built to fit your patient's needs and wants, at any level.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section_alt" id="about">
+        <div class="section_inner">
+          <div class="section_head">
+            <span class="section_num">02</span>
+            <span class="section_kicker">About us</span>
+          </div>
+          <div class="section_body">
+            <h2 class="reveal">Two jugglers, <span class="hl">one notation</span>.</h2>
+
+            <div class="creators">
+              <article class="creator reveal">
+                <div class="creator_photo">
+                  <img src="./src/lucas.png" alt="Lucas Zileri">
                 </div>
-                <div class="text_home"><h2>
-                    Points CS is a project that aims to empower occupational
-                  therapists and their patients by giving them tools to 
-                  teach and learn coordination in a fun, affordable,
-                  and effective way, and to give jugglers new tools and view about
-                  table juggling and coordination.
-                </h2></div>
-            </div>
-    </div>
-
-        
-
-    <div class="content_container" id="system_screen">
-            <center><h3>About The System:</h3></center>
-            <div class="content">
-                <div class="img_container system_image">
+                <div class="creator_text">
+                  <h3>Lucas Zileri</h3>
+                  <p class="creator_role">Professional juggler · ESAC, Brussels</p>
+                  <p>
+                    As a student he studied in Belgium's National Circus School (ESAC) and
+                    did postgraduate studies guided by Jay Gilligan in the Swedish circus
+                    school DOCH. As an artist he has performed in more than 10 different
+                    countries and collaborated widely with both circus artists and
+                    musicians. As a teacher he has taught in professional and
+                    non-professional circus schools and has given one-on-one guidance to
+                    jugglers of every level.
+                  </p>
+                  <p>
+                    Currently he's an artistic collaborator of Quattrox4 Circus
+                    Laboratory, helps organize Effective Altruism Italy and does this
+                    project.
+                  </p>
+                  <a class="link_arrow" href="https://instagram.com/lucas_zileri" target="_blank" rel="noopener">@lucas_zileri <span aria-hidden="true">↗</span></a>
                 </div>
-                <div class="text_container"><p>
-                    Points Coordination System (Points CS) is a project that aims to empower occupational therapists and their patients by giving them tools to teach and learn coordination in a fun, affordable, and effective way.<br><br>
-                    The project is based on Points Notation, a way of writing movement invented by us. Using this easily learnable notation you'll have both access to an infinite variety of moves and to a clear idea of how to organize them depending on your patient's needs and wants.<br><br>
-                    Because we want Points to arrive to as many people as possible, we've made it highly adaptable. There's no need for special objects, screens, or spaces: all you need is a couple of lessons (which can be taken online) and our cards (which you can even download and print by yourself if the expedition of the material is a problem).<br><br>
-                    We want to help you help.<br>
-                    Let's do it.<br>
-                    Point!</p></div>
+              </article>
+
+              <article class="creator reveal" style="--d:.1s">
+                <div class="creator_photo">
+                  <img src="./src/shawn.png" alt="Shawn Pinciara">
+                </div>
+                <div class="creator_text">
+                  <h3>Shawn Pinciara</h3>
+                  <p class="creator_role">Juggler · Computer Science for Digital Communication</p>
+                  <p>
+                    Shawn is a juggling-geek and internet-ninja that's currently studying
+                    Computer Science for Digital Communication at the University of Milan.
+                    He has wide experience doing circus-related projects among which are
+                    the development of Harmonic Throws Notation and assisting in the
+                    organization of the European Juggling Convention (EJC).
+                  </p>
+                  <p>
+                    He has also participated in many programming projects among which are
+                    the creation of the app N-Camera, which helps jugglers make better
+                    videos, and the co-creation of Gipron's webpage. Shawn's favorite
+                    things are aesthetics and colors.
+                  </p>
+                  <a class="link_arrow" href="https://instagram.com/shawnpinciara" target="_blank" rel="noopener">@shawnpinciara <span aria-hidden="true">↗</span></a>
+                </div>
+              </article>
             </div>
-    </div>
+          </div>
+        </div>
+      </section>
 
+      <section class="section" id="learn">
+        <div class="section_inner">
+          <div class="section_head">
+            <span class="section_num">03</span>
+            <span class="section_kicker">Learn · Workshop</span>
+          </div>
+          <div class="section_body">
+            <h2 class="reveal">Learn the notation, <span class="hl">build your program</span>.</h2>
 
-    <div class="content_container main_color_bg" id="about_us">
-            <center><h3>About Us:</h3></center>
-            <div class="content">
-                <div class="text_container"><p>Lucas Zileri is a professional juggler. As a student he studied in Belgium's National Circus School (ESAC) and did postgraduate studies guided by Jay Gilligan in the Swedish circus school DOCH.<br><br>
-                    As an artist he has performed in more than 10 different countries and collaborated widely with
-                    both circus artists and musicians. As a teacher he has taught in professional and non-professional
-                    circus schools and has given one-on-one guidance to jugglers of every level.<br><br>
-                    Currently he's an artistic collaborator of Quattrox4 Circus Laboratory, helps
-                    organize Effective Altruism Italy and does this project.<br><br>
-                    You can follow him in IG <a class="a_reset" href="https://instagram.com/lucas_zileri" target="_blank">here</a></p></div>
-                <div class="img_container lucas_image"></div>
-    </div>
-    <div class="content">
-                <div class="img_container shawn_image"></div>
-                <div class="text_container"><p>Shawn Pinciara is a juggling-geek and internet-ninja that’s currently studying Computer Science for Digital Communication at the University of Milan. 
-                    <br><br>
-                    He has wide experience doing circus-related projects among which are the development of Harmonic Throws Notation and assisting in the organization of the European Juggling Convention (EJC). 
-                    <br><br>            
-                    He has also participated in many programming projects among which are the creation of  the app N-Camera, which helps jugglers make better videos, and the co-creation Gipron’s webpage.
-                    <br><br>
-                    Shawn's favorite things are aesthetics and colors. 
-                    <br><br>
-                    You can follow him in IG <a class="a_reset" href="https://instagram.com/shawnpinciara" target="_blank">here</a>
-                </p> </div>
+            <div class="prose reveal" style="--d:.06s">
+              <p>
+                <strong>Points Notation modular course.</strong> We'll teach you the
+                notation and the method. We'll then guide you through the creation of a
+                program specially tailored to your target audience and help you implement
+                it.
+              </p>
+              <p>
+                The duration can be tailored to the event type, from a long workshop to
+                single one-shot lessons. We can teach you the notation in half an hour or
+                meet on multiple occasions to deepen the knowledge of Points.
+              </p>
             </div>
-    </div>
 
-    <div class="content_container" id="learn">
-            <center><h3>Learn</h3></center>
-            <div class="content">
-                <div class="text_container"> <p>
-                    <b><i>Points Notation modular course</i></b><br>
-                    <b>Objective:</b><br>
-                    We'll teach you the notation and the method. We'll then guide you through the creation of a
-                    program specially tailored to your target audience and help you implement it.<br><br>
-                    <b>Duration:</b> The duration can be tailored to the event type, from long workshop to single one shot lessons.<br>
-                    We can teach you the notation in half an hour or meet on multiple occasions to endeepen the knoledge of Points<br>
-                    What you'll get:<br>
-                    Understanding of how to read and create Points' sequences
-                    Lifetime access to all the material
-                    Your own personalized program<br><br>
-                    <b>Program:</b><br>
-                    The theory – How to read Points Notation<br>
-                    The practice – How to create your own sequences<br>
-                    The program – Creating a personalized program<br>
-                    The feedback – After you've implemented the program we'll discuss how
-                    it went and make adjustments together.<br>
-                    After this, you'll be able to keep in touch with us asking for advice.<br><br>
-                    <b><i>Or tell us how we can help you!</i></b><br>
-                    We'd love to know how we can make a proposal that fits your need. Are you a PE teacher that's
-                    looking for a fun and original PE class? A company seeking a team-building activity? A circus
-                    company trying to compose a new sequence for their show?<br><br>
-                    Write or call us and we'll find a way of doing it.
-                </p></div>
-                <div class="img_container learn_image"></div>
+            <ol class="steps">
+              <li class="step reveal">
+                <b>The theory</b>
+                <span>How to read Points Notation.</span>
+              </li>
+              <li class="step reveal" style="--d:.07s">
+                <b>The practice</b>
+                <span>How to create your own sequences.</span>
+              </li>
+              <li class="step reveal" style="--d:.14s">
+                <b>The program</b>
+                <span>Creating a personalized program for your audience.</span>
+              </li>
+              <li class="step reveal" style="--d:.21s">
+                <b>The feedback</b>
+                <span>After you've implemented it we'll discuss how it went and adjust it together.</span>
+              </li>
+            </ol>
+
+            <div class="prose reveal" style="margin-top:1.75rem">
+              <p>
+                You'll get an understanding of how to read and create Points' sequences,
+                lifetime access to all the material and your own personalized program.
+              </p>
+              <p>
+                <strong>Or tell us how we can help you!</strong> Are you a PE teacher
+                looking for a fun and original class? A company seeking a team-building
+                activity? A circus company composing a new sequence for a show? Write or
+                call us and we'll find a way of doing it.
+              </p>
             </div>
-            
-    </div>
 
-
-    <div class="footer main_color_bg" id="donate">
-            <center><h3>Let's keep in touch</h3></center>
-            <div class="content_start">
-                <div class="text_container"><p>Write to us:</p></div>
-                <div class="text_container"><p><a href="mailto:shawnpinciara@gmail.com" target="_blank">Email!</a></p></div>
+            <div class="hero_actions reveal" style="justify-content:flex-start">
+              <a class="btn btn_primary" href="mailto:pointsnotation@gmail.com">Ask about a workshop</a>
+              <a class="btn btn_ghost" href="./tutorial/">Open the workshop</a>
             </div>
-            <!--<div class="content_start">
-                <div class="text_container"><p>Offer us a coffee (or two!). Your support will help us develop this project further:</p></div>
-                <div class="text_container_left"><a href="https://ko-fi.com/points" target="_blank"><img src="./src/kofi.png" style="width: 3rem;"alt=""></a></div>
-            </div>-->
-    </div>
+          </div>
+        </div>
+      </section>
 
-        <!-- <div class="content_container" id="">
-            <center><h3></h3></center>
-            <div class="content">
-                <div class="img"></div>
-                <div class="text_container"></div>
+      <section class="section section_alt" id="starter-deck">
+        <div class="section_inner">
+          <div class="section_head">
+            <span class="section_num">04</span>
+            <span class="section_kicker">The starter deck</span>
+          </div>
+          <div class="section_body">
+            <h2 class="reveal">Points Notation <span class="hl">Starter Deck</span>.</h2>
+
+            <figure class="deck_photo reveal" style="--d:.03s">
+              <img src="./src/deck.png" alt="The Points Notation Starter Deck: teal box with the cards fanned out, top card showing a sequence in Points Notation" width="4032" height="3024">
+            </figure>
+
+            <button class="btn btn_primary deck_buy reveal" type="button" style="--d:.05s">Buy now!</button>
+
+            <p class="deck_lead reveal" style="--d:.07s">
+              The perfect way to learn Points Notation, the rhythmic table juggling
+              system!
+            </p>
+
+            <div class="prose reveal" style="--d:.08s">
+              <p>
+                Finding new ways to manipulate objects is always exciting, but having an
+                intuitive system to write, share, and explore those movements takes
+                things to a whole new level.
+              </p>
+              <p>
+                Points Notation is a clever new invention: a visual alphabet designed
+                specifically for rhythmic table juggling. This starter deck gives you
+                everything you need to jump right in.
+              </p>
+              <p>
+                You don't need to know complex rules. Just learn a couple of principles,
+                draw a card, read it, and try doing it! You can also mix and modify the
+                sequences to compose your own routines. Points Notation is an intuitive,
+                hands-on, and deeply engaging tool that organically adapts to your level
+                and interests.
+              </p>
             </div>
-        </div> -->
-    
-</body>
-    
-    
-  
-  <script>
-  </script>
 
+            <ol class="steps">
+              <li class="step reveal">
+                <b>Step 01</b>
+                <span>Learn a couple of principles from the guide cards.</span>
+              </li>
+              <li class="step reveal" style="--d:.07s">
+                <b>Step 02</b>
+                <span>Draw a sequence card from the deck.</span>
+              </li>
+              <li class="step reveal" style="--d:.14s">
+                <b>Step 03</b>
+                <span>Read it: the notation shows you the rhythm.</span>
+              </li>
+              <li class="step reveal" style="--d:.21s">
+                <b>Step 04</b>
+                <span>Try it. Then mix and modify to compose your own.</span>
+              </li>
+            </ol>
+
+            <h3 class="deck_sub reveal" style="margin-top:2.75rem">Who is it for?</h3>
+            <div class="tabs reveal" style="--d:.06s">
+              <div class="tab_list" role="tablist" aria-label="Who the starter deck is for">
+                <button class="tab" id="tab-beginners" type="button" role="tab" aria-selected="true" aria-controls="panel-beginners">Beginners</button>
+                <button class="tab" id="tab-jugglers" type="button" role="tab" aria-selected="false" aria-controls="panel-jugglers" tabindex="-1">Experienced jugglers</button>
+                <button class="tab" id="tab-teachers" type="button" role="tab" aria-selected="false" aria-controls="panel-teachers" tabindex="-1">Teachers</button>
+                <button class="tab" id="tab-therapists" type="button" role="tab" aria-selected="false" aria-controls="panel-therapists" tabindex="-1">Therapists</button>
+              </div>
+
+              <div class="tab_panel" id="panel-beginners" role="tabpanel" aria-labelledby="tab-beginners" tabindex="0">
+                <h3>Beginners new to juggling</h3>
+                <p>
+                  An inviting, low-barrier starting point where any tabletop becomes
+                  your practice space.
+                </p>
+              </div>
+
+              <div class="tab_panel" id="panel-jugglers" role="tabpanel" aria-labelledby="tab-jugglers" tabindex="0">
+                <h3>Experienced jugglers</h3>
+                <p>
+                  A fresh creative spark to break old habits, explore rhythmic patterns,
+                  and discover new ways to express yourself.
+                </p>
+              </div>
+
+              <div class="tab_panel" id="panel-teachers" role="tabpanel" aria-labelledby="tab-teachers" tabindex="0">
+                <h3>Teachers and educators</h3>
+                <p>
+                  An innovative, playful tool to teach coordination, rhythm, and
+                  creativity.
+                </p>
+              </div>
+
+              <div class="tab_panel" id="panel-therapists" role="tabpanel" aria-labelledby="tab-therapists" tabindex="0">
+                <h3>Physical and occupational therapists</h3>
+                <p>
+                  A practical, engaging resource to help patients practice fine motor
+                  skills and hand-eye coordination.
+                </p>
+              </div>
+            </div>
+
+            <h3 class="deck_sub reveal" style="margin-top:2.75rem">What's included</h3>
+            <div class="count_grid">
+              <article class="count_card reveal">
+                <span class="stat" data-count="50">50</span>
+                <span class="stat_label">Sequence cards</span>
+                <p>
+                  Each card features its own unique pattern written in Points Notation
+                  to challenge and inspire you.
+                </p>
+              </article>
+
+              <article class="count_card reveal" style="--d:.08s">
+                <span class="stat" data-count="4">4</span>
+                <span class="stat_label">Guide cards</span>
+                <p>
+                  Clear instructions explaining how the notation works and the different
+                  ways to play and compose with the deck.
+                </p>
+              </article>
+
+              <article class="count_card reveal" style="--d:.16s">
+                <span class="stat stat_icon" aria-hidden="true">▶</span>
+                <span class="stat_label">Online video tutorials</span>
+                <p>
+                  Access to dedicated video walkthroughs designed to give you a solid,
+                  in-depth understanding of Points Notation in action.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta" id="follow">
+        <div class="cta_inner">
+          <span class="section_kicker reveal">Let's keep in touch</span>
+          <h2 class="reveal" style="--d:.06s">Want to learn more<br>about Points?</h2>
+          <p class="reveal" style="--d:.12s">
+            Follow us on Instagram at <strong>@points_notation</strong> to see new
+            sequences and the latest updates.
+          </p>
+          <div class="hero_actions reveal" style="--d:.18s">
+            <a class="btn btn_light" href="https://www.instagram.com/points_notation/" target="_blank" rel="noopener">Follow @points_notation</a>
+            <a class="btn btn_outline_light" href="mailto:pointsnotation@gmail.com">Write to us</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer_inner">
+        <img class="footer_logo" src="./src/points_home.png" alt="POINTS">
+        <nav class="footer_nav" aria-label="Footer">
+          <a href="#system">The system</a>
+          <a href="#about">About us</a>
+          <a href="#learn">Learn</a>
+          <a href="#starter-deck">Starter deck</a>
+        </nav>
+        <p class="footer_note">The rhythmic table juggling system, made simple.</p>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        /* Mobile navigation */
+        var toggle = document.getElementById('nav_toggle');
+        var nav = document.getElementById('site_nav');
+
+        function closeNav() {
+          document.body.classList.remove('nav_open');
+          toggle.setAttribute('aria-expanded', 'false');
+        }
+
+        toggle.addEventListener('click', function () {
+          var open = document.body.classList.toggle('nav_open');
+          toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+
+        Array.prototype.forEach.call(nav.querySelectorAll('a'), function (link) {
+          link.addEventListener('click', closeNav);
+        });
+
+        document.addEventListener('keydown', function (event) {
+          if (event.key === 'Escape') closeNav();
+        });
+
+        /* Scroll progress + light hero parallax */
+        var bar = document.getElementById('scroll_bar');
+        var heroInner = document.getElementById('hero_inner');
+        var heroArt = document.querySelector('.hero_art');
+        var ticking = false;
+
+        function onScroll() {
+          if (ticking) return;
+          ticking = true;
+          window.requestAnimationFrame(function () {
+            var doc = document.documentElement;
+            var max = doc.scrollHeight - doc.clientHeight;
+            var ratio = max > 0 ? doc.scrollTop / max : 0;
+            bar.style.transform = 'scaleX(' + ratio + ')';
+
+            if (!reduceMotion && window.scrollY < window.innerHeight * 1.2) {
+              var y = window.scrollY;
+              heroInner.style.transform = 'translate3d(0,' + (y * 0.12) + 'px,0)';
+              heroInner.style.opacity = String(Math.max(0.15, 1 - y / (window.innerHeight * 1.15)));
+              if (heroArt) heroArt.style.transform = 'translate3d(0,' + (y * -0.18) + 'px,0)';
+            }
+
+            ticking = false;
+          });
+        }
+
+        window.addEventListener('scroll', onScroll, { passive: true });
+        onScroll();
+
+        /* Reveal on scroll */
+        var revealItems = document.querySelectorAll('.reveal');
+
+        if ('IntersectionObserver' in window && !reduceMotion) {
+          var revealObserver = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is_visible');
+                revealObserver.unobserve(entry.target);
+              }
+            });
+          }, { threshold: 0.14, rootMargin: '0px 0px -6% 0px' });
+
+          Array.prototype.forEach.call(revealItems, function (item) {
+            revealObserver.observe(item);
+          });
+        } else {
+          Array.prototype.forEach.call(revealItems, function (item) {
+            item.classList.add('is_visible');
+          });
+        }
+
+        /* Count-up numbers */
+        Array.prototype.forEach.call(document.querySelectorAll('[data-count]'), function (el) {
+          var target = parseInt(el.getAttribute('data-count'), 10);
+          el.textContent = '0';
+
+          function run() {
+            if (reduceMotion) {
+              el.textContent = target;
+              return;
+            }
+            var start = performance.now();
+            var duration = 1100;
+
+            function tick(now) {
+              var progress = Math.min((now - start) / duration, 1);
+              var eased = 1 - Math.pow(1 - progress, 3);
+              el.textContent = Math.round(target * eased);
+              if (progress < 1) window.requestAnimationFrame(tick);
+            }
+
+            window.requestAnimationFrame(tick);
+          }
+
+          if ('IntersectionObserver' in window) {
+            var countObserver = new IntersectionObserver(function (entries) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  run();
+                  countObserver.disconnect();
+                }
+              });
+            }, { threshold: 0.5 });
+            countObserver.observe(el);
+          } else {
+            run();
+          }
+        });
+
+        /* Tabs */
+        var tabList = document.querySelector('.tab_list');
+
+        if (tabList) {
+          var tabs = Array.prototype.slice.call(tabList.querySelectorAll('[role="tab"]'));
+
+          function activateTab(tab, moveFocus) {
+            tabs.forEach(function (item) {
+              var selected = item === tab;
+              var panel = document.getElementById(item.getAttribute('aria-controls'));
+              item.setAttribute('aria-selected', selected ? 'true' : 'false');
+              item.classList.toggle('is_active', selected);
+              item.tabIndex = selected ? 0 : -1;
+              if (panel) panel.classList.toggle('is_active', selected);
+            });
+            if (moveFocus) tab.focus();
+          }
+
+          tabs.forEach(function (tab, index) {
+            tab.addEventListener('click', function () {
+              activateTab(tab, false);
+            });
+
+            tab.addEventListener('keydown', function (event) {
+              var next = null;
+              if (event.key === 'ArrowRight') next = tabs[(index + 1) % tabs.length];
+              if (event.key === 'ArrowLeft') next = tabs[(index - 1 + tabs.length) % tabs.length];
+              if (event.key === 'Home') next = tabs[0];
+              if (event.key === 'End') next = tabs[tabs.length - 1];
+              if (next) {
+                event.preventDefault();
+                activateTab(next, true);
+              }
+            });
+          });
+
+          activateTab(tabs[0], false);
+        }
+
+        /* Highlight the section currently on screen (in-page links only) */
+        var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a')).filter(function (link) {
+          return link.getAttribute('href').charAt(0) === '#';
+        });
+        var sections = navLinks
+          .map(function (link) { return document.querySelector(link.getAttribute('href')); })
+          .filter(Boolean);
+
+        if ('IntersectionObserver' in window && sections.length) {
+          var navObserver = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (!entry.isIntersecting) return;
+              navLinks.forEach(function (link) {
+                var active = link.getAttribute('href') === '#' + entry.target.id;
+                if (active) {
+                  link.setAttribute('aria-current', 'true');
+                } else {
+                  link.removeAttribute('aria-current');
+                }
+              });
+            });
+          }, { rootMargin: '-45% 0px -50% 0px' });
+
+          sections.forEach(function (section) { navObserver.observe(section); });
+        }
+      })();
+    </script>
+  </body>
 </html>
